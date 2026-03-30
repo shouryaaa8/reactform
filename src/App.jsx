@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import './App.css'
 
-// USED W3FORMS FOR MAIL CONNECTION
+// USED WEB3FORMS FOR E-MAIL CONNECTION
 function App() {
   const [count, setCount] = useState(0)
 
