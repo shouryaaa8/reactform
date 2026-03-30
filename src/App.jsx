@@ -6,9 +6,9 @@ function App() {
 
   const [result, setResult] = useState("");
 
-  const onSubmit = async (event) => {
-    event.preventDefault();
-    const formData = new FormData(event.target);
+  const onSubmit = async (e) => {
+    e.preventDefault();
+    const formData = new FormData(e.target);
     formData.append("access_key", "eeda37d9-e108-4a89-87a3-84d4759d7015");
 
     const response = await fetch("https://api.web3forms.com/submit", {
