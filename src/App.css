@@ -1,0 +1,26 @@
+*{
+  box-sizing: border-box;
+}
+.container{
+  margin: auto;
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.but{
+  width: 20%;
+  margin: auto;
+  cursor: pointer;
+  background-color: orange;
+}
+
+.pad{
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.pad2{
+  padding-bottom: 90px;
+}
